@@ -1,0 +1,13 @@
+digraph proposed {
+  rankdir=LR; graph [fontname="Helvetica", fontsize=12, label="Proposed monthly reporting process (to-be)", labelloc=t, pad=0.3, nodesep=0.35, ranksep=0.45];
+  node [shape=box, style="rounded,filled", fillcolor="#eef2f8", color="#1f3864", fontname="Helvetica", fontsize=11];
+  edge [color="#5d6778", fontname="Helvetica", fontsize=10];
+  a [label="Club secretary fills one\nstandard Google Form\n(13 fields)"];
+  b [label="Responses land in one\nshared sheet automatically"];
+  c [label="Tableau dashboard\nrefreshes", fillcolor="#e3f1ea", color="#2e7d5b"];
+  d [label="Missing or\nlate?", shape=diamond, fillcolor="#fff4e5", color="#c8553d"];
+  e [label="Dashboard lists missing\nclubs; one reminder sent", fillcolor="#e3f1ea", color="#2e7d5b"];
+  f [label="Watch list flags clubs with\nlow attendance or late reports", fillcolor="#e3f1ea", color="#2e7d5b"];
+  g [label="ZRR shares dashboard\nlink with district"];
+  a -> b -> c -> d; d -> e [label="yes"]; e -> a; d -> f [label="no"]; f -> g;
+}

@@ -1,0 +1,14 @@
+digraph current {
+  rankdir=LR; graph [fontname="Helvetica", fontsize=12, label="Current monthly reporting process (as-is)", labelloc=t, pad=0.3, nodesep=0.35, ranksep=0.45];
+  node [shape=box, style="rounded,filled", fillcolor="#eef2f8", color="#1f3864", fontname="Helvetica", fontsize=11];
+  edge [color="#5d6778", fontname="Helvetica", fontsize=10];
+  a [label="Club secretary collects\nnumbers from WhatsApp,\nregisters, event photos"];
+  b [label="Writes report in own\nformat (Word / PDF /\nmessage)"];
+  c [label="Sends to ZRR by\nWhatsApp or email"];
+  d [label="Report by\nthe 10th?", shape=diamond, fillcolor="#fff4e5", color="#c8553d"];
+  e [label="ZRR follows up\none club at a time", fillcolor="#fde8e4", color="#c8553d"];
+  f [label="ZRR re-types numbers\ninto own spreadsheet", fillcolor="#fde8e4", color="#c8553d"];
+  g [label="Zone summary sent\nto district"];
+  a -> b -> c -> d; d -> f [label="yes"]; d -> e [label="no"]; e -> c; f -> g;
+  note [shape=note, fillcolor="#ffffff", color="#c8553d", fontsize=10, label="Pain points\n- no common format\n- manual re-typing\n- late reports chased by hand\n- no view of club trends"];
+}
